@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Packaging - Visualbox Advertising</title>
+	<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Oswald:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/footer.css">
+
+    <style>
+        /* =========================================
+           GLOBAL & PACKAGING PAGE STYLES
+        ========================================= */
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #f4f7fe;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        .font-syne { font-family: 'Syne', sans-serif; }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #FBC02D, #E3000F, #7B1FA2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* The Colorful Mesh Gradient using Visualbox Colors */
+        .bg-mesh {
+            background-image: 
+                radial-gradient(circle at 0% 0%, rgba(0, 174, 239, 0.15), transparent 50%),
+                radial-gradient(circle at 100% 0%, rgba(140, 198, 63, 0.15), transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(251, 192, 45, 0.15), transparent 50%),
+                radial-gradient(circle at 0% 100%, rgba(227, 0, 15, 0.1), transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(123, 31, 162, 0.1), transparent 60%);
+            background-attachment: fixed; 
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border-radius: 1.5rem;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease, border-color 0.4s ease;
+        }
+
+        /* Image Masking for Creative Feel */
+        .image-mask {
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            overflow: hidden;
+            transition: border-radius 0.5s ease-in-out;
+        }
+        .image-mask:hover { border-radius: 50% 50% 20% 80% / 25% 80% 20% 75%; }
+
+        /* Timeline specific */
+        .timeline-line-bg { background: rgba(0, 0, 0, 0.1); width: 4px; left: 50%; transform: translateX(-50%); }
+        .timeline-line-fill { background: linear-gradient(to bottom, #00AEEF, #8CC63F, #FBC02D, #E3000F); width: 4px; left: 50%; transform: translateX(-50%); height: 0%; }
+        
+        @media (max-width: 768px) {
+            .timeline-line-bg, .timeline-line-fill { left: 24px; transform: none; }
+        }
+    </style>
+     <link rel="icon" type="image/x-icon" href="assests/images/favicon_dark.ico?v=2">
+    
+    <link rel="icon" type="image/png" sizes="512x512" href="assests/images/favicon_dark.png?v=2">
+    
+    <link rel="apple-touch-icon" href="assests/images/favicon_dark.png?v=2"></head>
+<body class="bg-mesh antialiased selection:bg-[#FBC02D] selection:text-black">
+
+    <!-- Navbar Placeholder -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="relative overflow-hidden">
+        
+        <!-- 1. HERO SECTION -->
+        <section class="relative pt-40 pb-20 lg:pt-48 lg:pb-32 px-6 lg:px-12 max-w-[90rem] mx-auto min-h-[90vh] flex flex-col justify-center">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="gsap-hero z-10">
+                    <span class="text-[#FBC02D] font-bold uppercase tracking-[0.3em] text-sm mb-4 block drop-shadow-sm">Custom Packaging</span>
+                    <h1 class="font-syne text-5xl md:text-7xl font-black mb-6 text-[#1a1a1a] leading-tight">
+                        Unboxing Experiences <br> That Build <span class="text-gradient">Brands.</span>
+                    </h1>
+                    <p class="text-gray-600 text-lg md:text-xl max-w-xl leading-relaxed mb-8">
+                        Wrap up success with our packaging expertise — where every box, paper bag, paper pouch, and plastic pouch becomes a brand ambassador, stealing the spotlight for your product. <br>
+                        <!-- We don't just make boxes. We engineer structural masterpieces that protect your product, captivate your audience, and dominate the retail shelf. -->
+                    </p>
+                    <a href="#contact-cta" class="inline-flex items-center gap-3 text-white bg-gradient-to-r from-[#E3000F] to-[#7B1FA2] hover:from-[#7B1FA2] hover:to-[#E3000F] rounded-full px-8 py-4 font-syne font-bold uppercase tracking-wider transition-all hover:scale-105 shadow-[0_10px_20px_rgba(227,0,15,0.3)]">
+                        Design Your Box <i class="fa-solid fa-box-open"></i>
+                    </a>
+                </div>
+                
+                <!-- Hero Visual -->
+                <div class="relative w-full h-[500px] lg:h-[600px] gsap-hero-img">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-[#FBC02D] to-[#E3000F] rounded-full filter blur-[80px] opacity-30 animate-pulse"></div>
+                    <img src="assests/images/hero5.png" alt="Premium Packaging Design" class="w-full h-full object-cover rounded-3xl shadow-2xl relative z-10 transform -rotate-3 hover:rotate-0 transition-transform duration-700">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. THE VALUE (Why Custom Packaging) -->
+        <section class="py-24 px-6 lg:px-12 max-w-[90rem] mx-auto">
+            <div class="text-center mb-16 gsap-fade-up">
+                <span class="text-[#2A3F84] font-bold uppercase tracking-[0.3em] text-sm mb-4 block">The Value</span>
+                <h2 class="font-syne text-4xl md:text-5xl font-black text-[#1a1a1a]">More Than Just a Container</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="tilt-card w-full h-full">
+                    <div class="glass-card h-full p-8 md:p-10 flex flex-col items-center text-center">
+                        <div class="w-16 h-16 rounded-2xl bg-orange-100 text-[#F57C00] flex items-center justify-center text-3xl mb-6 shadow-sm">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-4">Brand Recognition</h3>
+                        <p class="text-gray-600 leading-relaxed font-outfit">Your packaging is your silent salesman. We create visually striking designs that make your product instantly recognizable on any shelf.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="tilt-card w-full h-full">
+                    <div class="glass-card h-full p-8 md:p-10 flex flex-col items-center text-center">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-100 text-[#00AEEF] flex items-center justify-center text-3xl mb-6 shadow-sm">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-4">Structural Integrity</h3>
+                        <p class="text-gray-600 leading-relaxed font-outfit">Beauty meets brawn. Our engineered structures ensure your product remains safe and secure from the factory floor to the customer's hands.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="tilt-card w-full h-full">
+                    <div class="glass-card h-full p-8 md:p-10 flex flex-col items-center text-center">
+                        <div class="w-16 h-16 rounded-2xl bg-green-100 text-[#8CC63F] flex items-center justify-center text-3xl mb-6 shadow-sm">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-4">Sustainable Choices</h3>
+                        <p class="text-gray-600 leading-relaxed font-outfit">We offer eco-friendly, recyclable paper board options that align with modern sustainability goals without compromising on premium feel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CAPABILITIES GRID -->
+        <section class="py-24 px-6 lg:px-12 max-w-[90rem] mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="gsap-fade-right">
+                    <span class="text-[#8CC63F] font-bold uppercase tracking-[0.3em] text-sm mb-4 block">Capabilities</span>
+                    <h2 class="font-syne text-4xl md:text-5xl font-black text-[#1a1a1a] mb-6">Versatile Manufacturing for Every Sector</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">From lightweight folding cartons for pharmaceuticals to ultra-premium rigid boxes for luxury apparel, our Pune facility is equipped to handle complex structures and high-volume runs with flawless consistency.</p>
+                    
+                    <ul class="space-y-4 font-syne font-bold text-xl text-[#1a1a1a]">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-[#8CC63F]"></i> Folding Cartons (Mono Cartons)</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-[#8CC63F]"></i> Corrugated Master Cartons</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-[#8CC63F]"></i> Premium Rigid Boxes</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-[#8CC63F]"></i> Food-Grade & Pharma Packaging</li>
+                    </ul>
+                </div>
+                
+                <div class="relative h-[600px] gsap-fade-left">
+                    <div class="absolute inset-0 bg-gradient-to-bl from-[#8CC63F] to-[#00AEEF] rounded-[3rem] transform rotate-3"></div>
+                    <img src="assests/images/sweets.png" onerror="this.src='https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'" alt="Box Manufacturing" class="absolute inset-0 w-full h-full object-cover rounded-[3rem] shadow-2xl transform -rotate-3 transition-transform duration-500 hover:rotate-0">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FINISHES & EMBELLISHMENTS (Horizontal Scroll) -->
+        <!-- We use a dark background here specifically to make the shiny finishes pop -->
+        <section class="py-24 relative bg-[#0d0f17] overflow-hidden">
+            <div class="max-w-[90rem] mx-auto px-6 lg:px-12 relative z-10 mb-12">
+                <span class="text-[#FBC02D] font-bold uppercase tracking-[0.3em] text-sm mb-4 block">The Premium Touch</span>
+                <h2 class="font-syne text-4xl md:text-5xl lg:text-6xl font-black text-white">
+                    Finishes & <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#FBC02D] to-[#E3000F]">Embellishments</span>
+                </h2>
+            </div>
+
+            <!-- Horizontal Scroll Wrapper -->
+            <div class="flex overflow-x-auto gap-8 px-6 lg:px-12 pb-10 hide-scrollbar snap-x snap-mandatory relative z-10 gsap-port-track">
+                
+                <!-- Finish 1 -->
+                <div class="relative min-w-[85vw] md:min-w-[450px] h-[500px] rounded-3xl overflow-hidden group snap-center shadow-2xl border border-gray-800">
+                    <img src="assests/images/rigid-boxes.jpg" alt="Foil Stamping" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <div class="w-12 h-12 rounded-full bg-[#FBC02D]/20 text-[#FBC02D] flex items-center justify-center mb-4 border border-[#FBC02D]/50"><i class="fa-solid fa-gem"></i></div>
+                        <h3 class="font-syne text-3xl font-bold text-white mb-2">Foil Stamping</h3>
+                        <p class="text-gray-300 font-outfit">Add a touch of luxury with metallic gold, silver, or holographic foils that catch the light and the eye.</p>
+                    </div>
+                </div>
+
+                <!-- Finish 2 -->
+                <div class="relative min-w-[85vw] md:min-w-[450px] h-[500px] rounded-3xl overflow-hidden group snap-center shadow-2xl border border-gray-800">
+                    <img src="assests/images/piza.png" alt="Embossing" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <div class="w-12 h-12 rounded-full bg-white/10 text-white flex items-center justify-center mb-4 border border-white/30"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3 class="font-syne text-3xl font-bold text-white mb-2">Embossing & Debossing</h3>
+                        <p class="text-gray-300 font-outfit">Create a tactile experience. Raised or recessed elements invite customers to physically interact with your packaging.</p>
+                    </div>
+                </div>
+
+                <!-- Finish 3 -->
+                <div class="relative min-w-[85vw] md:min-w-[450px] h-[500px] rounded-3xl overflow-hidden group snap-center shadow-2xl border border-gray-800">
+                    <img src="assests/images/tarah.jpg" alt="Spot UV" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <div class="w-12 h-12 rounded-full bg-[#00AEEF]/20 text-[#00AEEF] flex items-center justify-center mb-4 border border-[#00AEEF]/50"><i class="fa-solid fa-droplet"></i></div>
+                        <h3 class="font-syne text-3xl font-bold text-white mb-2">Spot UV Coating</h3>
+                        <p class="text-gray-300 font-outfit">Highlight specific logos or patterns with a high-gloss finish that contrasts beautifully against a matte background.</p>
+                    </div>
+                </div>
+
+                 <!-- Finish 4 -->
+                 <div class="relative min-w-[85vw] md:min-w-[450px] h-[500px] rounded-3xl overflow-hidden group snap-center shadow-2xl border border-gray-800">
+                    <img src="assests/images/plain-boxes.jpg" alt="Lamination" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <div class="w-12 h-12 rounded-full bg-[#E3000F]/20 text-[#E3000F] flex items-center justify-center mb-4 border border-[#E3000F]/50"><i class="fa-solid fa-hand-sparkles"></i></div>
+                        <h3 class="font-syne text-3xl font-bold text-white mb-2">Specialty Lamination</h3>
+                        <p class="text-gray-300 font-outfit">From velvety "soft-touch" to scratch-resistant matte, we offer laminations that protect and elevate the unboxing feel.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. STRUCTURAL DESIGN PROCESS (Vertical Interactive Timeline) -->
+        <section class="py-32 px-6 lg:px-12 max-w-[60rem] mx-auto relative">
+            <div class="text-center mb-20">
+                <span class="text-[#7B1FA2] font-bold uppercase tracking-[0.3em] text-sm mb-4 block">The Process</span>
+                <h2 class="font-syne text-4xl md:text-5xl font-black text-[#1a1a1a]">From Concept to Carton</h2>
+            </div>
+
+            <!-- Timeline Container -->
+            <div class="relative timeline-container">
+                <!-- The Lines -->
+                <div class="absolute top-0 bottom-0 timeline-line-bg z-0 rounded-full"></div>
+                <div class="absolute top-0 timeline-line-fill z-10 rounded-full"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-20 flex flex-col md:flex-row justify-between items-center mb-16 md:mb-24 gsap-step">
+                    <div class="md:w-5/12 order-2 md:order-1 text-left md:text-right mt-6 md:mt-0 pl-12 md:pl-0">
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-2">1. Structural Engineering</h3>
+                        <p class="text-gray-600 font-outfit">We analyze your product's weight, fragility, and dimensions to engineer the perfect die-line and structure.</p>
+                    </div>
+                    <div class="absolute left-6 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-[#00AEEF] rounded-full flex items-center justify-center font-bold text-[#00AEEF] shadow-[0_0_15px_rgba(0,174,239,0.4)]">1</div>
+                    <div class="md:w-5/12 order-3 md:order-3"></div> <!-- Spacer -->
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-20 flex flex-col md:flex-row justify-between items-center mb-16 md:mb-24 gsap-step">
+                    <div class="md:w-5/12 order-2 md:order-3 text-left mt-6 md:mt-0 pl-12 md:pl-0">
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-2">2. Prototyping & Mockups</h3>
+                        <p class="text-gray-600 font-outfit">Before mass production, we provide physical white mockups (dummies) to ensure perfect fit and functionality.</p>
+                    </div>
+                    <div class="absolute left-6 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-[#8CC63F] rounded-full flex items-center justify-center font-bold text-[#8CC63F] shadow-[0_0_15px_rgba(140,198,63,0.4)]">2</div>
+                    <div class="md:w-5/12 order-1 md:order-1"></div> <!-- Spacer -->
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-20 flex flex-col md:flex-row justify-between items-center mb-16 md:mb-24 gsap-step">
+                    <div class="md:w-5/12 order-2 md:order-1 text-left md:text-right mt-6 md:mt-0 pl-12 md:pl-0">
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-2">3. Artwork & Pre-Press</h3>
+                        <p class="text-gray-600 font-outfit">Your graphics are mapped onto the dieline. We meticulously check colors, bleeds, and typography for flawless printing.</p>
+                    </div>
+                    <div class="absolute left-6 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-[#FBC02D] rounded-full flex items-center justify-center font-bold text-[#FBC02D] shadow-[0_0_15px_rgba(251,192,45,0.4)]">3</div>
+                    <div class="md:w-5/12 order-3 md:order-3"></div> <!-- Spacer -->
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative z-20 flex flex-col md:flex-row justify-between items-center gsap-step">
+                    <div class="md:w-5/12 order-2 md:order-3 text-left mt-6 md:mt-0 pl-12 md:pl-0">
+                        <h3 class="font-syne text-2xl font-bold text-[#1a1a1a] mb-2">4. Mass Production</h3>
+                        <p class="text-gray-600 font-outfit">Using state-of-the-art offset machinery, die-cutters, and folder-gluers, your packaging is printed, finished, and assembled.</p>
+                    </div>
+                    <div class="absolute left-6 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-[#E3000F] rounded-full flex items-center justify-center font-bold text-[#E3000F] shadow-[0_0_15px_rgba(227,0,15,0.4)]">4</div>
+                    <div class="md:w-5/12 order-1 md:order-1"></div> <!-- Spacer -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. CALL TO ACTION (Reusing the 3D overlapping card design) -->
+        <!-- <section class="py-20 relative" id="contact-cta">
+            <div class="w-[92%] max-w-5xl mx-auto relative z-30">
+                <div class="relative bg-[#111322] rounded-[2.5rem] p-8 md:p-10 lg:p-12 shadow-[0_20px_40px_rgba(0,0,0,0.4)] border border-[#2A3F84]/30 overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8 group">
+                    <div class="absolute -bottom-40 -right-10 w-[150%] md:w-[70%] h-80 bg-[#00AEEF] rounded-[100%] -rotate-12 z-0 pointer-events-none transition-transform duration-700 group-hover:scale-105"></div>
+                    <div class="absolute -bottom-48 -right-20 w-[130%] md:w-[60%] h-80 bg-[#8CC63F] rounded-[100%] -rotate-12 z-0 pointer-events-none transition-transform duration-700 delay-75 group-hover:scale-105"></div>
+                    <div class="absolute -top-32 -left-20 w-64 h-64 bg-[#7B1FA2] rounded-full filter blur-[80px] opacity-30 z-0 pointer-events-none"></div>
+
+                    <div class="relative z-10 text-center md:text-left md:w-3/5">
+                        <h2 class="font-syne text-3xl md:text-4xl lg:text-5xl leading-[1.1] font-black text-white mb-3">
+                            Ready to box your <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#FBC02D] to-[#E3000F]">brilliant idea?</span>
+                        </h2>
+                        <p class="font-outfit text-gray-300 text-base md:text-lg font-light">Let's engineer your perfect package today.</p>
+                    </div>
+
+                    <div class="relative z-10 md:w-2/5 flex justify-center md:justify-end">
+                        <a href="contact.html" class="inline-flex items-center gap-3 bg-gradient-to-r from-[#E3000F] to-[#F57C00] hover:from-[#F57C00] hover:to-[#E3000F] text-white font-syne font-bold text-base px-8 py-4 rounded-full uppercase tracking-wider transition-all hover:scale-105 hover:shadow-[0_10px_20px_rgba(227,0,15,0.4)]">
+                            Start a Project
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+    </main>
+
+    <!-- Footer Section -->
+    <!-- Note: mt-32 adds space above the footer to accommodate the overlapping 3D CTA Card -->
+    
+
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Page Specific Script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            
+            // 1. Fetch Navbar & Footer
+            fetch('navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    const nav = document.getElementById('navbar-placeholder');
+                    if (nav) nav.innerHTML = data;
+                    if(typeof initNavbarLogic === 'function') initNavbarLogic();
+                });
+
+            fetch('footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    const footer = document.getElementById('footer-placeholder');
+                    if (footer) footer.innerHTML = data;
+                    // The footer script in script.js handles animations
+                });
+
+            // 2. GSAP ANIMATIONS
+            if (typeof gsap !== 'undefined' && gsap.plugins && gsap.plugins.ScrollTrigger) {
+                gsap.registerPlugin(ScrollTrigger);
+
+                // Hero Animation
+                gsap.from(".gsap-hero > *", { y: 40, opacity: 0, duration: 1, stagger: 0.2, ease: "power4.out", delay: 0.1 });
+                gsap.from(".gsap-hero-img", { x: 50, opacity: 0, duration: 1.2, ease: "power3.out", delay: 0.4 });
+
+                // Section Headers Fade Up
+                gsap.utils.toArray(".gsap-fade-up").forEach(elem => {
+                    gsap.from(elem, {
+                        scrollTrigger: { trigger: elem, start: "top 85%" },
+                        y: 50, opacity: 0, duration: 0.8, ease: "power3.out"
+                    });
+                });
+
+                // Side-by-side Capabilities
+                gsap.from(".gsap-fade-right", {
+                    scrollTrigger: { trigger: ".gsap-fade-right", start: "top 80%" },
+                    x: -60, opacity: 0, duration: 1, ease: "power3.out"
+                });
+
+                gsap.from(".gsap-fade-left", {
+                    scrollTrigger: { trigger: ".gsap-fade-left", start: "top 80%" },
+                    x: 60, opacity: 0, duration: 1, ease: "power3.out"
+                });
+
+                // Horizontal Mouse Wheel Scroll for Finishes
+                const portTrack = document.querySelector('.gsap-port-track');
+                if (portTrack) {
+                    portTrack.addEventListener('wheel', (e) => {
+                        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                            const isAtStart = portTrack.scrollLeft === 0;
+                            const isAtEnd = portTrack.scrollLeft >= (portTrack.scrollWidth - portTrack.clientWidth) - 2; 
+                            
+                            if ((e.deltaY < 0 && isAtStart) || (e.deltaY > 0 && isAtEnd)) return; 
+                            
+                            e.preventDefault();
+                            portTrack.scrollBy({ left: e.deltaY, behavior: 'smooth' });
+                        }
+                    }, { passive: false }); 
+                }
+
+                // Interactive Timeline Line Drawing
+                gsap.to(".timeline-line-fill", {
+                    scrollTrigger: {
+                        trigger: ".timeline-container",
+                        start: "top center", // Start drawing when top of container hits center of screen
+                        end: "bottom center", // Finish drawing when bottom of container hits center
+                        scrub: 0.5 // Smoothly ties animation to scroll bar
+                    },
+                    height: "100%",
+                    ease: "none"
+                });
+
+                // Pop in timeline steps
+                gsap.utils.toArray(".gsap-step").forEach((step, i) => {
+                    gsap.from(step, {
+                        scrollTrigger: {
+                            trigger: step,
+                            start: "top 70%"
+                        },
+                        y: 50,
+                        opacity: 0,
+                        duration: 0.8,
+                        ease: "back.out(1.2)"
+                    });
+                });
+            }
+
+            // 3. 3D Hover Tilt Effect for Value Cards
+            const tiltCards = document.querySelectorAll('.tilt-card');
+            tiltCards.forEach(card => {
+                const innerCard = card.firstElementChild;
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left; 
+                    const y = e.clientY - rect.top;  
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const tiltX = ((y - centerY) / centerY) * -10; // Subtler tilt than index page
+                    const tiltY = ((x - centerX) / centerX) * 10;
+                    innerCard.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale3d(1.02, 1.02, 1.02)`;
+                    innerCard.style.transition = 'none'; 
+                });
+                card.addEventListener('mouseleave', () => {
+                    innerCard.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+                    innerCard.style.transition = 'transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275)'; 
+                });
+                innerCard.style.transition = 'transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            });
+        });
+    </script>
+
+
+        <script src="js/navbar.js"></script>
+
+<script>
+fetch("navbar.html")
+.then(res => res.text())
+.then(data => {
+    document.getElementById(
+        "navbar-placeholder"
+    ).innerHTML = data;
+});
+</script>
+
+<div id="footer-placeholder"></div>
+    
+    <!-- Global Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
